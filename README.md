@@ -1,49 +1,23 @@
+<h1 align="center">Hi, I'm Saumya Neupane 👋</h1>
 
+<h3 align="center">Researcher | Cognitive Neuroscience | Human–AI Interaction | Language Models vs. Human Judgment</h3>
 
-###
+---
 
-<p align="left">My name is  Saumyaaaa and I'm a  tech nerd.</p>
+### 💡 About Me
 
-###
+I'm a researcher focused on how minds and machines understand the world. My interests are cognitive neuroscience, human AI interaction, and how language models compare with human judgment, especially in language, uncertainty and perception. I design careful, repeatable studies, report limits plainly, and share data, prompts and papers openly. I'm always exploring: cognition, language, and the methods that let us measure them well.
 
-<h2 align="left">About me</h2>
+---
 
-###
+### 🌐 Connect with me:
 
-<p align="left">✨ Creating bugs since 2021<br>
+[<img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />](https://linkedin.com/in/saumyaneupane)
 
-###
+[saumyaneupane.com.np](https://saumyaneupane.com.np)
 
-<h2 align="left">I code with</h2>
+---
 
-###
+### 🛠️ Languages & Tools:
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-</div>
-
-###
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,postgres,mysql,mongodb,docker,git,github,linux" alt="Languages and tools" />

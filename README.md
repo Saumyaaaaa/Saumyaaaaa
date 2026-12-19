@@ -6,7 +6,7 @@
 
 ### 💡 About Me
 
-I'm a researcher focused on how minds and machines understand the world. My interests are cognitive neuroscience, human AI interaction, and how language models compare with human judgment, especially in language, uncertainty and perception. I design careful, repeatable studies, report limits plainly, and share data, prompts and papers openly. I'm always exploring: cognition, language, and the methods that let us measure them well.
+I'm a researcher focused on how minds and machines understand the world. My interests are cognitive neuroscience, human–AI interaction, and how language models compare with human judgment, especially in language, uncertainty and perception. I design careful, repeatable studies, report limits plainly, and share data, prompts and papers openly. I'm always exploring: cognition, language, and the methods that let us measure them well.
 
 ---
 
@@ -20,4 +20,4 @@ I'm a researcher focused on how minds and machines understand the world. My inte
 
 ### 🛠️ Languages & Tools:
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,postgres,mysql,mongodb,docker,git,github,linux" alt="Languages and tools" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,jupyter,kaggle,postgres,mysql,mongodb,docker,git,github,linux" alt="Languages and tools" />
